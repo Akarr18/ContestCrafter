@@ -257,10 +257,10 @@ export const GET = async (request, { params }) => {
       });
     } catch (error) {
       console.log(error);
-      console.log("Codeforces API is currently down... Please again try later");
+      console.log("Codeforces API is currently down... Please try again later");
       return new Response(
         JSON.stringify({
-          message: "Codeforces API is currently down... Please again try later",
+          message: "Codeforces API is currently down... Please try again later",
           ok: false,
           codeforcesId,
           APIDown: true,
